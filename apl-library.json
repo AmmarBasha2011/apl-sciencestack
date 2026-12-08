@@ -1,0 +1,20 @@
+{
+  "name": "sciencestack",
+  "package": "sciencestack",
+  "version": "1.0.0",
+  "title": "مكتبة sciencestack — مكتبة sciencestack للغة APL للغة APL",
+  "description": "مكتبة sciencestack للغة APL. كلمات عربية للغة APL تلف حزمة sciencestack.",
+  "entry": "sciencestack_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sciencestack"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sciencestack"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sciencestack"
+}
